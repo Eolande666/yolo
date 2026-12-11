@@ -2,6 +2,26 @@
 
 基于本地 Ultralytics 8.4.7 源码的无人机训练与批量检测实验。保留 `ultralytics/` 完整包、`configs/` 和自定义脚本。
 
+
+## 项目概览
+
+- **用途**：训练无人机目标检测模型，并对图片进行批量推理。
+- **输入**：YOLO 格式的数据集、数据配置和模型权重。
+- **输出**：训练结果、检测可视化、YOLO 标签及检测汇总 CSV。
+
+## 快速使用
+
+先按脚本中的配置准备数据和权重，并调整路径、设备与输出目录，再运行所需入口：
+
+```bash
+# 批量图片检测
+python detect_images.py
+# 合成数据训练实验
+python train_three_synth.py
+```
+
+合成训练素材可由[泊松融合项目](https://github.com/Eolande666/poisson_image_editing)生成。各训练脚本对应不同实验配置，按需选择即可。
+
 ## 安装
 
 ```bash
